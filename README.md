@@ -1,4 +1,12 @@
-# react-spectrum-sample
+<p align="center"><img src="docs/assets/banner.png" alt="react-spectrum-sample: A sample React app showing basic Adobe React Spectrum components" width="880"></p>
+
+<p align="center"><strong>A sample React app showing basic Adobe React Spectrum components</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/react-spectrum-sample" alt="License"></a> <a href="https://github.com/conao3/react-spectrum-sample/stargazers"><img src="https://img.shields.io/github/stars/conao3/react-spectrum-sample?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+<h1>react-spectrum-sample</h1>
 
 A sample project demonstrating [Adobe React Spectrum](https://react-spectrum.adobe.com/react-spectrum/), a collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.
 
