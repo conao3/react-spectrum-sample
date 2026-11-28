@@ -32,6 +32,10 @@ Start the development server:
 npm start
 ```
 
+![Main screen with a button, a name text field, and a submit button](images/main.png)
+
+The screenshot shows the sample with its placeholder data in the light theme.
+
 Build for production:
 
 ```bash
