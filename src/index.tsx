@@ -1,4 +1,4 @@
-import * as ReactDOM from 'react-dom';
+import {createRoot} from 'react-dom/client';
 
 import {Provider, defaultTheme, Button, ActionButton, TextField} from '@adobe/react-spectrum';
 
@@ -19,4 +19,4 @@ function App() {
   );
 }
 
-ReactDOM.render(<App />, document.getElementById('root'));
+createRoot(document.getElementById('root')!).render(<App />);
