@@ -11,7 +11,7 @@ function App() {
       <TextField
         label="Name"
         labelPosition="side"
-        placeholder="John Smith"
+        description="e.g. John Smith"
         width="size-2000"
         />
       <ActionButton marginStart="size-150">Submit</ActionButton>
