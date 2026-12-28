@@ -22,7 +22,7 @@ npm run build
 
 ## Preview
 
-[images/main.png]
+![Main](images/main.png)
 
 ## Components
 
